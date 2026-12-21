@@ -1,6 +1,8 @@
 # Karang Courier — Seaplane of the Thousand Isles
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--flight--game-ff5a3c)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/banken07/karang-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/banken07/karang-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 Fly the mail between emerald islands in the K-7 Camar, a twin-float seaplane.
 Six courier sorties across a seeded tropical archipelago: harbour gates,
